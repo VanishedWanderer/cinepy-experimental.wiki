@@ -2,6 +2,7 @@
 ## Transition FAB->New Cinepy-Voting
 Fab expands to full-page view, while background vanishes using the shared-axis principle.
 Fab is also triggered on swipe-up
+When App is first loaded the FAB Clapperboard Icon animates (a single clap)
 
 # Add [Kinogeh] Page
 ## 1: Add People
